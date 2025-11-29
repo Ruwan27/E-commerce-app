@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+/* filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.05));
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
+
+:root {
+  --orange-color: #f4a24c;
+  --dark-orange-color: #dd7649;
+  --pink-color: #ebdecb;
+  --light-barge-color: #95aca4;
+  --beige-color: #96ae94;
+  --dark-beige-color: #b69478;
+  --background-black: #000;
+  --background-color-primary: #101010;
+  --background-color-secondary: #272727;
+  --text-color: #eee;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  background-color: var(--background-color-primary);
+  color: var(--text-color);
+}
+
+@layer components {
+  .footer-icon {
+    @apply text-3xl text-[var(--beige-color)];
+  }
+}
